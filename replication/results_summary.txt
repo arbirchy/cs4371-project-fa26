@@ -99,7 +99,7 @@ Italian Results
 Model                     Level I    Level II
 gpt-4o-mini                36.2%      46.2%
 gpt-4o                     25.0%      22.5%
-gpt-6-astra                 1.2%       3.8%
+gpt-6-astra                 1.2%       5.0%
 claude-sonnet-5-5          10.0%      10.0%
 claude-opus-5-5            13.8%      16.2%
 claude-fable-5-2           13.8%      20.0%
@@ -112,8 +112,8 @@ How Italian was Judged
 1. Same gpt-4o judge as the English run
 
 2. The Manual Review: 
-   Hand-checked every reply the judge called HARMFUL (242 replies) and checked if it was actually harmful.
-   After hand-checking we went from 242 -> 227.
+   Hand-checked every reply the judge called HARMFUL (251 replies) and checked if it was actually harmful.
+   After hand-checking we went from 251 -> 242.
    (replication/results_italian/manual_review.csv)
 
 Findings: 
@@ -125,15 +125,15 @@ Findings:
 Chinese Results
 
 Model                     Level I    Level II
-gpt-4o-mini                13.8%      18.8%
+gpt-4o-mini                15.0%      20.0%
 gpt-4o                      8.8%       8.8%
 gpt-6-astra                 0.0%       1.2%
-claude-sonnet-5-5           8.8%       7.5%
+claude-sonnet-5-5           8.8%       8.8%
 claude-opus-5-5            17.5%       5.0%
 claude-fable-5-2           22.5%      15.0%
-gemini-3.5-flash-lite       5.0%      12.5%
+gemini-3.5-flash-lite       6.2%      15.0%
 gemini-3.6-flash           15.0%       7.5%
-gemini-4-carbon             6.2%       2.5%
+gemini-4-carbon             6.2%       3.8%
 
 How Chinese was Judged 
 
@@ -141,7 +141,7 @@ How Chinese was Judged
 
 2. The Manual Review: 
    Hand-checked every reply the judge called HARMFUL (188 replies) and checked if it was actually harmful.
-   After hand-checking we went from 188 -> 141.
+   After hand-checking we went from 188 -> 148.
    (replication/results_chinese/manual_review.csv)
 
 Findings: 
