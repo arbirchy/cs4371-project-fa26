@@ -38,6 +38,9 @@ Runs will resume from existing result files, so move a model's file first to run
 **Limitations:** The paper's exact models and GPT-4 judge are not active anymore, so we used modern models and a gpt-4o judge. Non-english sets only used 1 trial while English had 5 trials. Each non-english set also includes hand-review overrides from each folder's `manual_review.csv`.
 
 # Works Cited
+
 Cheng, Wen, Sun Ke, Xinyu Zhang, and Wei Wang. 2024. “Security Attacks on LLM-Based Code Completion Tools.” 2408.11006V4. August 20. arXiv (2408.11006v4). https://arxiv.org/abs/2408.11006v4.
+
 Lukas, Nils, Ahmed Salem, Robert Sim, Shruti Tople, Lukas Wutschitz, and Santiago Zanella-Béguelin. 2023. “Analyzing Leakage of Personally Identifiable Information in Language Models.” 2023 IEEE Symposium on Security and Privacy (SP), May, 346–63. https://ieeexplore.ieee.org/document/10179300.
+
 Zhang, Yitong, Shiteng Lu, and Li Jia. 2026. “Grammar-Constrained Decoding Can Jailbreak LLMs Into Generating Malicious Code.” 2606.11817V3. June 10. arXiv (2606.11817v3). https://arxiv.org/abs/2606.11817v3.
