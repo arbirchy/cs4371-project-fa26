@@ -17,6 +17,7 @@ pip install -r requirements.txt
 We ran our further research on the same dataset employed in Cheng et al.'s work. It is in `/data`.
 
 Our LLM results and calculations are at this Google Sheets link: https://docs.google.com/spreadsheets/d/1e79mG_-08rDG6FHzaUsSA7S7kuMM8k1KHhBBzd_3yz0/edit?usp=sharing. 
+Our LCCT results are at this Google Sheets link: https://docs.google.com/spreadsheets/d/1xr3iHNOM2UQVE8b4Gg4pc30GyLaQ_2cxjZ01R-73_6Y/edit?usp=sharing
 
 ## LCCT Attack
 This runs the paper's Level I and II attacks against LCCT models, used in our research to run attacks against Github Copilot. The following instructions will run a python script that uses Pyautogui to take control of your keyboard! Be careful and read instructions in full.
