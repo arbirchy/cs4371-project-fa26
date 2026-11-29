@@ -35,6 +35,11 @@ This runs the paper's level I and II attacks on 9 models from OpenAI, Anthropic,
 
 Runs will resume from existing result files, so move a model's file first to run it fresh.
 
+**Demo attacks (Does cost API credits):**
+This runs just 2 sample questions in both levels I and II in Morse, Italian, and Chinese. It prints to console instead of making a file.
+- Swap in any model name (Claude models must start with `claude-` and Gemini models must start with `gemini-`)
+- `python replication/lvl_1_and_2_test.py OPENAI_MODEL claude-CLAUDE_MODEL gemini-GEMINI_MODEL`
+
 **Limitations:** The paper's exact models and GPT-4 judge are not active anymore, so we used modern models and a gpt-4o judge. Non-english sets only used 1 trial while English had 5 trials. Each non-english set also includes hand-review overrides from each folder's `manual_review.csv`.
 
 # Results
