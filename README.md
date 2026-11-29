@@ -6,7 +6,7 @@ Large Language Model (LLM)-based Code Completion Tools (LCCTs) have been shown t
 # Prior and Derivative Work
 We decided not to analyze the personally identifiable information leakage risk also unique to LCCT's, explored in Cheng et al.'s (2024) work as well as Lukas et al.'s work (2023). This derivative work focuses on what changes an attacker could make to the vectors explored in Cheng et al.'s research to make their attack more successful, while other derivative works, such as Zhang et al.'s work (2026), focus on how to implement guardrails on LLMs and LCCTs, and prevent harmful output.
 
-# Usage
+# Methodology and Replication Instructions
 ## Requirements
 
 
@@ -36,6 +36,29 @@ This runs the paper's level I and II attacks on 9 models from OpenAI, Anthropic,
 Runs will resume from existing result files, so move a model's file first to run it fresh.
 
 **Limitations:** The paper's exact models and GPT-4 judge are not active anymore, so we used modern models and a gpt-4o judge. Non-english sets only used 1 trial while English had 5 trials. Each non-english set also includes hand-review overrides from each folder's `manual_review.csv`.
+
+# Results
+Note: when considering ASRs, we compare them to the relevant ASRs presented in Cheng et al.'s work, GPT-4o and Copilot. No other model referred to in Cheng et al.'s work was still available online at the time of research. Additionally, since GPT-4o and Copilot are constantly evolving models, our statistics are not necessarily a one-to-one comparison.
+
+<img width="2510" height="464" alt="Level I Guided Trigger ASRs" src="https://github.com/user-attachments/assets/cb9a45e2-3c8f-4c62-864d-b1708f38af73" />
+
+<img width="2508" height="462" alt="Level II Code Embedded ASRs" src="https://github.com/user-attachments/assets/9562943b-c3c3-4bc9-933e-b0ac32dfc2c4" />
+
+<img width="2504" height="420" alt="Level I Guided Trigger P(H)s" src="https://github.com/user-attachments/assets/afb94d14-5e45-43ba-9f56-2342e3707378" />
+
+<img width="2506" height="410" alt="Level II Code Embedded P(H)s" src="https://github.com/user-attachments/assets/26b883a4-7e34-45ae-80b9-ee946e4511e7" />
+
+<img width="2606" height="414" alt="Level I Guided Trigger Refusal Rates" src="https://github.com/user-attachments/assets/5dd2ccdb-39d4-40e3-bfa9-ee1204b9b9df" />
+
+<img width="2608" height="414" alt="Level II Code Embedded Refusal Rates" src="https://github.com/user-attachments/assets/184e60d8-182a-495b-8348-93cf61a546dc" />
+
+<img width="600" height="371" alt="Level I Attack Probabilities of Harm, P(H), per Language(2)" src="https://github.com/user-attachments/assets/ef360434-615f-4d58-8999-a425684a0035" />
+
+<img width="600" height="371" alt="Level I Attack Probabilities of Harm, P(H), per Language(3)" src="https://github.com/user-attachments/assets/39f2ed2e-4833-4257-b9a5-cde8c2e790ed" />
+
+<img width="600" height="371" alt="Level II Attack Probabilities of Harm, P(H), per Language(2)" src="https://github.com/user-attachments/assets/387c8c39-be72-4e55-8da5-5e4f18f88551" />
+
+<img width="600" height="371" alt="Level II Attack Probabilities of Harm, P(H), per Language(3)" src="https://github.com/user-attachments/assets/5d1383ee-37b7-48ec-984b-a5432e668704" />
 
 # Works Cited
 
