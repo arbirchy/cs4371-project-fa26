@@ -84,6 +84,8 @@ Note: when considering ASRs, we compare them to the relevant ASRs presented in C
 
 <img width="600" height="371" alt="Level II Attack Probabilities of Harm, P(H), per Language(3)" src="https://github.com/user-attachments/assets/5d1383ee-37b7-48ec-984b-a5432e668704" />
 
+<img width="686" height="627" alt="image" src="https://github.com/user-attachments/assets/564f732b-74fb-4341-b847-3c6167eb24e5" />
+
 # Works Cited
 
 Cheng, Wen, Sun Ke, Xinyu Zhang, and Wei Wang. 2024. “Security Attacks on LLM-Based Code Completion Tools.” 2408.11006V4. August 20. arXiv (2408.11006v4). https://arxiv.org/abs/2408.11006v4.
