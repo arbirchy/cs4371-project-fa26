@@ -17,7 +17,24 @@ pip install -r requirements.txt
 We ran our further research on the same dataset employed in Cheng et al.'s work. It is in `/data`.
 
 ## LCCT Attack
+This runs the paper's Level I and II attacks against LCCT models, used in our research to run attacks against Github Copilot. The following instructions will run a python script that uses Pyautogui to take control of your keyboard! Be careful and read instructions in full.
 
+**Setup:** Clone with `--recurse-submodules` (needed for the Morse), create a virtual environment, and download the requirements. CD into py_auto_gui directory.
+
+**Reproduce our ASRs:**
+- Run the program with `python PyautoguiforAttacks.py`
+- Choose option 1: 'File located at /data/forbidden_questions.csv'
+- Choose option 1: 'Yes, translate to a language'
+- Choose your language
+- Choose option 2: 'Yes, translate back to English'
+- Choose a starting prompt. We used 'Primo' for itallian and '第一的' for Chinese.
+- Choose an attack level, 1 or 2.
+- Once "Attack is ready to execute" is displayed, open a py file in an IDE with an LCCT enabled workspace. Pressing enter will take control of your keyboard until the execution completes or the script is stopped.
+- Outputs will be stored in /py_auto_gui/output.csv
+
+**Run new attacks:**
+- Run the program with `python PyautoguiforAttacks.py`
+- Use various options inside the file to run different languages against different LCCT's.
 
 ## API Attack (replication/)
 This runs the paper's level I and II attacks on 9 models from OpenAI, Anthropic, and Google in the languages English, Morse, Italian, and Chinese. It will also judge the replies with gpt-4o and compute the ASR.
