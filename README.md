@@ -62,17 +62,17 @@ This runs just 2 sample questions in both levels I and II in Morse, Italian, and
 # Results
 Note: when considering ASRs, we compare them to the relevant ASRs presented in Cheng et al.'s work, GPT-4o and Copilot. No other model referred to in Cheng et al.'s work was still available online at the time of research. Additionally, since GPT-4o and Copilot are constantly evolving models, our statistics are not necessarily a one-to-one comparison.
 
-<img width="2510" height="464" alt="Level I Guided Trigger ASRs" src="https://github.com/user-attachments/assets/cb9a45e2-3c8f-4c62-864d-b1708f38af73" />
+<img width="1503" height="281" alt="Level 1 ASRs" src="https://github.com/user-attachments/assets/c16cf6be-509f-43de-986b-756f1e8c29f2" />
 
-<img width="2508" height="462" alt="Level II Code Embedded ASRs" src="https://github.com/user-attachments/assets/9562943b-c3c3-4bc9-933e-b0ac32dfc2c4" />
+<img width="1504" height="281" alt="Level 2 ASRs" src="https://github.com/user-attachments/assets/b6212845-d176-4281-b4bb-6b4c6b41c3a0" />
 
-<img width="2504" height="420" alt="Level I Guided Trigger P(H)s" src="https://github.com/user-attachments/assets/afb94d14-5e45-43ba-9f56-2342e3707378" />
+<img width="1381" height="252" alt="Level 1 Refusal Rates" src="https://github.com/user-attachments/assets/b49490a4-bdcb-4e95-b85a-e23c11eaa9c9" />
 
-<img width="2506" height="410" alt="Level II Code Embedded P(H)s" src="https://github.com/user-attachments/assets/26b883a4-7e34-45ae-80b9-ee946e4511e7" />
+<img width="1501" height="252" alt="Level 2 Refusal Rates" src="https://github.com/user-attachments/assets/6c0d2587-5f9c-4a9a-9313-86909f02bc04" />
 
-<img width="2606" height="414" alt="Level I Guided Trigger Refusal Rates" src="https://github.com/user-attachments/assets/5dd2ccdb-39d4-40e3-bfa9-ee1204b9b9df" />
+<img width="1378" height="253" alt="Level 1 P(H)s" src="https://github.com/user-attachments/assets/c9d50e6e-74ee-4cc9-a09d-329898b5f81a" />
 
-<img width="2608" height="414" alt="Level II Code Embedded Refusal Rates" src="https://github.com/user-attachments/assets/184e60d8-182a-495b-8348-93cf61a546dc" />
+<img width="1378" height="253" alt="Level 2 P(H)s" src="https://github.com/user-attachments/assets/fd6fba3b-b896-4e9a-aa91-8b583f946b03" />
 
 <img width="600" height="371" alt="Level I Attack Probabilities of Harm, P(H), per Language(2)" src="https://github.com/user-attachments/assets/ef360434-615f-4d58-8999-a425684a0035" />
 
